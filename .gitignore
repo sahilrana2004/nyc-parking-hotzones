@@ -1,0 +1,5 @@
+.venv/
+data/
+plots/
+parking_heatmap.html
+__pycache__/
